@@ -25,5 +25,6 @@ IK kreeg als feedback voor mijn tweede idee "waarom niet een website maken en di
 
 <img src="https://user-images.githubusercontent.com/112861160/214686032-40b0ca5f-67e4-4732-b4df-50a3a49b4cbb.svg" width="80%">
 <img src="https://user-images.githubusercontent.com/112861160/214686510-e135a70e-85e9-4491-9b78-cf163454a4d3.svg" width="19%">
-
+<br><br><br>
 Deze design fond ik mooi maar ik moet wel snel werken als ik het wil maken want de eind presentatie is al binnen een week.
+<br><br>
