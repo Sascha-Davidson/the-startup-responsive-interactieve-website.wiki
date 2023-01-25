@@ -10,8 +10,6 @@ verander hun personeel pagina door het te stylen alsof hun meer een team zijn + 
 ### notatie's<br>
 Bij de presentatie heb ik in mijn nootboek meerdere pagina's gevuld met belangrijke informatie voor de 2 projecten. Ook hebben we 2 x 2 papieren gekregen over de opdracht om na te lezen. Deze heb ik voor optie 1 doorgelezen omdat deze mij het leuks leek om te maken. 
 
-pagina 1 & 2
-
 <img src="https://user-images.githubusercontent.com/112861160/214677023-079553c9-82bb-4761-9c2b-f5545aaae3fe.jpg" width="24%">
 <img src="https://user-images.githubusercontent.com/112861160/214678076-ab56f93d-7278-40f8-8197-b21437464ed6.jpg" width="24%">
 <img src="https://user-images.githubusercontent.com/112861160/214678392-03e8e0f1-ae2c-4534-8ed5-c25f7e6d0090.jpg" width="24%">
