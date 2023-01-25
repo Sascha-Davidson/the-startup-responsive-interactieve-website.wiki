@@ -7,6 +7,7 @@ maak een website die niet toegankelijk is voor mensen zonder beperking, maar zor
 ### optie 2
 verander hun personeel pagina door het te stylen alsof hun meer een team zijn + gebuik ai om hun foto's te laten bewegen zoals in "Harry Potter" (extra credit: als je de camera van een laptop of telefoon jou laat filmen zodat je ook op een kaartje kan worden geplaatst).
 
+### optie die ik heb gekozen
 Ik ben voor de eerste optie gegaan, omdat ik voor mijn vorige projecten veel met web toegankelijkheid gedaan. Daarom leek het mij nu leuk om een website te ontwerpen die minder toegankelijk is voor de mensen zonder disability. Na het gesprek kreeg ik meteen al een idee dat mij gaaf leek om te maken. 
 Ze hadden aan ons gevraagd of we wilden communiceren via Slack maar dat lukten bij mij niet omdat ik elke keer een error kreeg.
 We kunnen hun bereiken via mail of een programma "Slack", Ik kon niet Slack gebruiken omdat ik elke keer een error ontvangt zo ik heb mijn communicatie tot mail gelaten.
