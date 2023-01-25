@@ -13,8 +13,7 @@ Ik heb 2 schets per idee en 1 breakdown schets gemaakt voor beide ideeën. Ik wi
 
 ### ontwerp schets
 
-<img src="https://user-images.githubusercontent.com/112861160/214683616-e1da4a75-e48a-4b0d-9c55-e37aab60d667.jpg" width="49%">
-<img src="https://user-images.githubusercontent.com/112861160/214683616-e1da4a75-e48a-4b0d-9c55-e37aab60d667.jpg" width="49%">
+<img src="https://user-images.githubusercontent.com/112861160/214683616-e1da4a75-e48a-4b0d-9c55-e37aab60d667.jpg" width="600px">
 
 ### breakdown schets
 
