@@ -4,7 +4,7 @@ Dit is de start-up project die ik gemaakt heb voor "Digital Natives". Bij dit pr
 
 ![logo-digital-natives-title](https://user-images.githubusercontent.com/112861160/214617436-93a912c2-6898-4468-8521-028c4ad5b020.svg)
 
-IK met Koop
+IK met Koos
 
 ![20230126_123958](https://user-images.githubusercontent.com/112861160/214839057-89a6e67b-c68d-4620-846e-62878f8da6e5.jpg)
 
