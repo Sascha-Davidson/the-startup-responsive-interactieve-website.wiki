@@ -2,6 +2,8 @@
 Deze opdracht vraagt van ons dat we een responsive website maken zo ik ben met al mijn ontwerpen mobile first begonnen.
 
 ### idee 1
+https://sascha-davidson.github.io/the-startup-responsive-interactieve-website/mobile-first-demo/index.html
+
 Na mijn ontwerpen ben ik begonnen met het maken van de eerste idee (met audio fragment). Ik begon door mijn website padding te geven en met `calc` het `100vh / 100svh` te geven ` - ` de hoeveelheid van mijn `margin/padding` zodat de website een vast voormaat krijgt. daarna ben ik content gaan schrijven om de pagina te stylen. Ik koos er voor om de campagne een eigen identiteit te geven, hiervoor maakte ik een eigen logo om als campagne identiteit te gebruiken. Ik heb online meerdere manieren gevonden om text ui het scherm te zeten maar de screen reader het wel te laten voorlezen. Volgens veel mensen is de manier die ik nu in mijn code heb staan het meest populairst om te doen.
 
  ` position: absolute;
@@ -16,6 +18,8 @@ Deze oplossing werkt voor mij, maar niet de helle screen reader werkt. Ik weet n
 Deze pagina ben ik nooit meer me verder gegaan.
 
 ### idee 2<br>
+https://sascha-davidson.github.io/the-startup-responsive-interactieve-website/mobile-first-demo/idee-2.html
+
 > deze pagina is niet meer zoals hij eerst was ik ben in het docement verder gaan werken en heb deze later terug gezocht. Het idee van de pagina en uitwerking gaf mij inspiratie voor mijn laatste resultaat.
 
 ik begon door de design van idee 1 aan te passen. De elementen die ik niet nodig had heb ik verwijderd en ben daarna nieuwe elementen gaan maken. Ik wilde een website in een website maken als design. doordat ik 2 lagen over elkaar moet zetten heb ik zitten rotzooien met `position: absolute`, `z-index` & `padding/margin`. Deze werkte niet mee omdat een object absolute is en de styling daar ander voor werkt. Uiteindelijk heb ik het voor elkaar gekregen maar netjes was het niet. het eerste dat ik ging testen was of de `blur + clip-path` werkte. 
@@ -24,6 +28,8 @@ toen deden we de tweede code review, bij deze was ik meer vastgehouden dat het b
 >Voor dit idee heb ik een nieuwe schets gemaakt (zie deze in ontwerp). 
 
 ### idee 2-v2<br>
+https://sascha-davidson.github.io/the-startup-responsive-interactieve-website/mobile-first-demo/index-v2.html
+
 >Deze website heb in op snel tempo moeten maken omdat nog geen 6 dagen later de deadline is. Ik heb 4 van de 6 dagen gewerkt aan mijn bestand (vrijdagavond, maandag, dinsdag & woensdag). Ik werkte volle dagen om mijn website mooi te maken.
 
 Ik heb besloten om de pagina die ik in Illustrator heb gemaakt te maken in code. Om dit ontwerp te maken ben ik vanaf 0 begonnen met mijn code schrijven. Ik heb special een nieuwe CSS & JS bestand gemaakt zodat ik mijn andere document niet ga aanpassen.  In mijn hoofd heb ik zitten denken hoe ik mijn bestand moet maken als ik met `position: absolute`, `z-index` & `padding/margin` beide pagina's ga stylen. De eerste regel die ik mezelf gaf is dat ik geen boom aftakking mag maken vanuit `header`, alleen zijn kinderen en kleinkinderen. Ik heb eerst 1 pagina zitten stylen zoals ik het wil. Bij dit proces heb ik veel technieken gebruikt die we hebben behandeld in de les, zoals: ` animatie ` ` Custom Properties ` ` Javascript ` ` @media screen ` `enz`. 
