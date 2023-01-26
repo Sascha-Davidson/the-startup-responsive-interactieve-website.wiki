@@ -40,6 +40,8 @@ Toen de pagina ge-styled is zoals ik het wilde, heb ik het gekopieerd en in de `
 
 Bekijk hier mijn code: https://github.com/Sascha-davidson/the-startup-responsive-interactieve-website/blob/main/mobile-first-demo/styles/styles-v2.css#L107-L138
 
+![image](https://user-images.githubusercontent.com/112861160/214839370-8c4a59f1-06e8-45e1-8440-3dfbde4ad1b0.png)
+
 IK heb ook veel dingen moeten uitzeten voor screen readers omdat ik 1 lay-out maak voor mensen met een 1 lay-out voor mensen zonder screen reader, Maar bij deze wilde ik ook dat mensen niet zomaar de achtergrond kunnen selecteren zo ik heb deze ook uit moeten zeten. Doordat ik allemaal dingen uit en aan moet zetten heb meer diepte gekregen in hoe het werkt en waar je het moet doen. Ondank dat ik het op veel plekken heb gedaan werkt het niet overal. 
 
 Ook heb ik mijn tekst laten schrijven door ChatGPT. Dit leek mijn een gaaf iets om uit te proberen. Hierdoor heb ik veel teksten gekregen om op mijn website te zeten. Toen het te veel teksten waren heef hij het voor mijn zitten samenvatten. ChatGPT is ook een leuke ervaring die ik heb gebruikt.
