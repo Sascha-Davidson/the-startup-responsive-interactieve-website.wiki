@@ -24,13 +24,17 @@ toen deden we de tweede code review, bij deze was ik meer vastgehouden dat het b
 >Voor dit idee heb ik een nieuwe schets gemaakt (zie deze in ontwerp). 
 
 ### idee 2-v2<br>
-Ik heb besloten om de pagina die ik in Illustrator heb gemaakt te maken in code. Om dit ontwerp te maken ben ik vanaf 0 begonnen met mijn code schrijven. Ik heb special een nieuwe CSS & JS bestand gemaakt zodat ik mijn andere document niet ga aanpassen. Deze website heb in op snel tempo moeten maken omdat nog geen 6 dagen later de deadline is. Ik heb 4 van de 6 dagen gewerkt aan mijn bestand (vrijdagavond, maandag, dinsdag & woensdag). Ik werkte volle dagen om mijn website mooi te maken. In mijn hoofd heb ik zitten denken hoe ik mijn bestand moet maken als ik met `position: absolute`, `z-index` & `padding/margin` beide pagina's ga stylen. De eerste regel die ik mezelf gaf is dat ik geen boom aftakking mag maken vanuit `header`, alleen zijn kinderen en kleinkinderen. Ik heb eerst 1 pagina zitten stylen zoals ik het wil. Bij dit proces heb ik veel technieken gebruikt die we hebben behandeld in de les, zoals: ` animatie ` ` Custom Properties ` ` Javascript ` ` @media screen ` `enz`. 
+>Deze website heb in op snel tempo moeten maken omdat nog geen 6 dagen later de deadline is. Ik heb 4 van de 6 dagen gewerkt aan mijn bestand (vrijdagavond, maandag, dinsdag & woensdag). Ik werkte volle dagen om mijn website mooi te maken.
+
+Ik heb besloten om de pagina die ik in Illustrator heb gemaakt te maken in code. Om dit ontwerp te maken ben ik vanaf 0 begonnen met mijn code schrijven. Ik heb special een nieuwe CSS & JS bestand gemaakt zodat ik mijn andere document niet ga aanpassen.  In mijn hoofd heb ik zitten denken hoe ik mijn bestand moet maken als ik met `position: absolute`, `z-index` & `padding/margin` beide pagina's ga stylen. De eerste regel die ik mezelf gaf is dat ik geen boom aftakking mag maken vanuit `header`, alleen zijn kinderen en kleinkinderen. Ik heb eerst 1 pagina zitten stylen zoals ik het wil. Bij dit proces heb ik veel technieken gebruikt die we hebben behandeld in de les, zoals: ` animatie ` ` Custom Properties ` ` Javascript ` ` @media screen ` `enz`. 
+<br><br><br>
+Het volgende is best veel tekst maar dit is mijn trots voor deze website.
 
 Toen de pagina ge-styled is zoals ik het wilde, heb ik het gekopieerd en in de `main` gezet. toen was het even kijken hoe ik de `main` onder de header zet. Ik heb het `position: absolute; top: 0; left: 0;` gemaakt hierdoor kwam het boven de header te staan. Toen heb ik op mijn `body{ display: flex; flex-direction: collume; ` hierdoor kan ik de `zindex` aanpassen van mijn `header` en `main`. Nu werkten het, maar toen ik thuis mijn website op mijn monitor bekeek werken het niet. Mijn header heeft een `max-width + margin: 0 auto;`. Hierdoor werkte het niet voor mensen met een te groot scherm. Toen bedacht ik me de we♥web van de meneer van We Transver hoe hij een ogen op een banane heeft gezet. Hij dee `position: absolute; top: 50%; left: 50% transform: translate(-50% -50%)` ik snapte niet waarom hij het dat dee maar dat was om te zorgen dat image altijd in het midden blijft staan als de screen size anders is. Dit heb ik kunnen gebruiken op mijn website door mijn `main` ook een `max-width` te geven en dan `left: 50% transform: translateX(-50%)` zodat mijn pagina ook in het midden gaat staan. 
 
 Bekijk hier mijn code: https://github.com/Sascha-davidson/the-startup-responsive-interactieve-website/blob/main/mobile-first-demo/styles/styles-v2.css#L107-L138
 
-Dit is best veel tekst maar dit is mijn trots voor deze website.
-
-
-
+IK heb ook veel dingen moeten uitzeten voor screen readers omdat ik 1 lay-out maak voor mensen met een 1 lay-out voor mensen zonder screen reader, Maar bij deze wilde ik ook dat mensen niet zomaar de achtergrond kunnen selecteren zo ik heb deze ook uit moeten zeten. Doordat ik allemaal dingen uit en aan moet zetten heb meer diepte gekregen in hoe het werkt en waar je het moet doen. Ondank dat ik het op veel plekken heb gedaan werkt het niet overal. 
+<br><br><br>
+Nu is mijn tijd op en moet ik de fouten/imperfecties die er zijn er in laten zitten.
+<br><br><br>
