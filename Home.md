@@ -10,4 +10,4 @@ IK met Koos
 
 Gezamenlijke groep foto
 
-"deze komt hier"
+![IMG_3022](https://user-images.githubusercontent.com/112861160/214864090-36ef335b-1278-4773-8106-65ae2a1fdffd.jpg)
