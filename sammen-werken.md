@@ -14,6 +14,7 @@ https://github.com/WesleySchorel/funda-details-page/issues/15
 
 ### Ik heb woensdag 25 januari hulp gekregen van mijn broertje Calvin.
 > Mijn broertjes doen game development en weten hoe je dingen in Javascript moet zoeken/schrijven.
+
 Ik heb bij mijn broertje gevraagd wat ik verkeerd dee. Waar ik 1 functie in twee dellen probeerde te schrijven moest ik het tegelijkertijd oproepen. Ook zij hij dat ik naar de Offspring moet kijken. Hij liet zien hoe je het deon en wat het doet. 
 
 https://github.com/Sascha-davidson/the-startup-responsive-interactieve-website/blob/main/mobile-first-demo/scripts/script-v2.js#L30-L50
