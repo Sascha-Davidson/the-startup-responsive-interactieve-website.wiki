@@ -1,4 +1,4 @@
-## mijn controles<br>
+## mijn testen<br>
 voor Het testen van deze website heb ik mijn code gecontroleerd met html validator, lighthouse en eigen controle door een keyboard navigatie test en screen reader test.
 
 ### html validator<br>
