@@ -1,4 +1,4 @@
-### Ik heb vrijdag 13 januari Amir.
+### Ik heb vrijdag 13 januari Amir geholpen.
 Ik heb hem geholpen met de header van zijn website maken en bijna alle issues te oplossen tegelijkertijd. ik heb tussen de 3 en 4 uur met Amir aan zijn website zitten werken. Hieronder zie je een link naar zijn issues en een issue die mij benoemd.
 
 issues
