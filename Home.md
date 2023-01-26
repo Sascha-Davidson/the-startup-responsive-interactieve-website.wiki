@@ -7,3 +7,7 @@ Dit is de start-up project die ik gemaakt heb voor "Digital Natives". Bij dit pr
 IK met Koop
 
 ![20230126_123958](https://user-images.githubusercontent.com/112861160/214839057-89a6e67b-c68d-4620-846e-62878f8da6e5.jpg)
+
+Gezamenlijke groep foto
+
+"deze komt hier"
