@@ -2,7 +2,7 @@
 Voor dit project ben ik en 6 mede studenten uitgenodigd bij "Digital Natives" voor een project. Bij dit project heb ik kennis gemaakt met Koos & Larg. Van hun kregen we twee opdrachten waar we uit konden kiezen om voor hun te maken. 
 
 ### optie 1 
-maak een website die niet toegankelijk is voor mensen zonder beperking, maar zorg dat iemand met een screen reader de website goed kan gebruiken.
+maak een website die niet toegankelijk is voor mensen zonder beperking, maar zorg dat iemand met een screen reader de website goed kan gebruiken. Ook moeten de mensen die de website zien iets van een interface krijgen dat ze kunnen zien waar de website over gaat.
 
 ### optie 2
 verander hun personeel pagina door het te stylen alsof hun meer een team zijn + gebuik ai om hun foto's te laten bewegen zoals in "Harry Potter" (extra credit: als je de camera van een laptop of telefoon jou laat filmen zodat je ook op een kaartje kan worden geplaatst).
