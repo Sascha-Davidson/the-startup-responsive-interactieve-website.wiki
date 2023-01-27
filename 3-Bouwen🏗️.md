@@ -14,6 +14,8 @@ Deze oplossing werkt voor mij, maar niet de helle screen reader werkt. Ik weet n
 
 Deze pagina ben ik nooit meer me verder gegaan.
 
+![image](https://user-images.githubusercontent.com/112861160/214568205-77fd8660-6662-4f02-96ef-8708717522cb.png)
+
 ### idee 2<br>
 [zie idee 2](https://sascha-davidson.github.io/the-startup-responsive-interactieve-website/mobile-first-demo/idee-2.html)
 
@@ -23,6 +25,8 @@ ik begon door de design van idee 1 aan te passen. De elementen die ik niet nodig
 
 toen deden we de tweede code review, bij deze was ik meer vastgehouden dat het bij mij gedaan werd omdat we bij de eerste mij niet echt gedaan hadden vangwege tijd te kort. Dit was ook het geval bij de tweede maar ik wilde met een docent naar mijn website kijken. Ik kreeg snel een issues van Justis over mijn ontwerp, waarom een pagina in een pagina je kan ook een helle website/pagina maken. Hierdoor ben ik gaan testen door mijn idee naar een helle pagina te zeten. Dit heb ik getest door mijn document aan te passen om te kijken of het kan. Vandaar dat het document er nu best raar uit ziet. 
 >Voor dit idee heb ik een nieuwe schets gemaakt [( zie deze in ontwerp)](https://github.com/Sascha-davidson/the-startup-responsive-interactieve-website/wiki/2-Ontwerpen-%F0%9F%8E%A8). 
+
+![image](https://user-images.githubusercontent.com/112861160/214568919-4460e012-c5fe-42e0-ba34-8cddce16ea16.png)
 
 ### idee 2-v2<br>
 [zie idee 2 versie 2 uitwerking](https://sascha-davidson.github.io/the-startup-responsive-interactieve-website/mobile-first-demo/index-v2.html)
@@ -46,4 +50,7 @@ IK heb ook veel dingen moeten uitzeten voor screen readers omdat ik 1 lay-out ma
 Ook heb ik mijn tekst laten schrijven door ChatGPT. Dit leek mijn een gaaf iets om uit te proberen. Hierdoor heb ik veel teksten gekregen om op mijn website te zeten. Toen het te veel teksten waren heef hij het voor mijn zitten samenvatten. ChatGPT is ook een leuke ervaring die ik heb gebruikt.
 <br><br><br>
 Nu is mijn tijd op en moet ik de fouten/imperfecties die er zijn er in laten zitten.
+
+![image](https://user-images.githubusercontent.com/112861160/215067798-79826f0a-2c83-4d9e-a05d-3b5c856be9b4.png)
+
 <br><br><br>
