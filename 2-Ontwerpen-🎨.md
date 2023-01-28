@@ -20,7 +20,7 @@ Ik heb 2 schets per idee en 1 breakdown schets gemaakt voor beide ideeën. Ik wi
 <img src="https://user-images.githubusercontent.com/112861160/214683747-b3922d0c-ec82-471e-8724-c80713ad304b.jpg" width="600px">
 
 ## Na de tweede code review<br>
-IK kreeg als feedback voor mijn tweede idee "waarom niet een website maken en die blurren in plaats van het design als een pagina onder je website". Hier in had de docent gelijk, waarom zou ik het zo doen. Daarna heb ik een ontwerp gemaakt voor een helle website om te kijken hoe het er uit zou zien. Dat is de volgende schets:
+IK kreeg als feedback voor mijn tweede idee "waarom niet een website maken en die blurren in plaats van het design als een pagina onder je website". Hier in had de docent gelijk, waarom zou ik het zo doen. Daarna heb ik een ontwerp gemaakt voor een helle website om te kijken hoe het er uit zou zien. Dat is de volgende ontwerp die ik gemaakt heb in Illustrator:
 
 <img src="https://user-images.githubusercontent.com/112861160/214686032-40b0ca5f-67e4-4732-b4df-50a3a49b4cbb.svg" width="80%">
 <img src="https://user-images.githubusercontent.com/112861160/214686510-e135a70e-85e9-4491-9b78-cf163454a4d3.svg" width="19%">
